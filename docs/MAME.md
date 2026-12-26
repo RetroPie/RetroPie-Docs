@@ -428,7 +428,7 @@ While in a game, press <kbd>Tab</kbd> to open the MAME menu, then choose the Inp
 |BIOS | `/home/pi/RetroPie/BIOS/mame` |
 |Samples | `/home/pi/RetroPie/roms/mame/samples` |
 
-**MAME Version**: Similar to [MAME](#mame), `lr-mame` follows the monthtly MAME releases, so there is no single version. Installing from binary will probably get a version that's a little behind the current MAME, but the upstream Libretro repository tries to keep up with MAME's monthly releases, so installing from source 
+**MAME Version**: Similar to [MAME](#mame), `lr-mame` follows the monthly MAME releases, so there is no single version. Installing from binary will probably get a version that's a little behind the current MAME, but the upstream Libretro repository tries to keep up with MAME's monthly releases, so installing from source 
 
 **_NOTE_**: installing from source requires a lot of RAM and CPU power, on Pi3 and lower end systems could take more than a day. Use the binary release when available.
 

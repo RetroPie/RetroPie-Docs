@@ -132,7 +132,7 @@ If you wish to launch your games using shell scripts, then the `<extension>` and
 	<command>%ROM%</command>
 
 
-For each game, a shell script will need to be created in the roms folder as defined in the `<path>` tag  in in your custom `es_systems.cfg` file.
+For each game, a shell script will need to be created in the roms folder as defined in the `<path>` tag in your custom `es_systems.cfg` file.
 
 Using the example from the [Doom Mods](Doom#to-launch-doom-mods-pwads) page, the shell script to launch the Batman Doom mod in pr-boom would be:
 

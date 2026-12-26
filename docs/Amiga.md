@@ -163,7 +163,7 @@ Some games use mouse instead of joystick. D-Pad can be switched between joystick
 
 ### Core configuration
 
-The PUAE core has a comprehesive set of configuration options which control the emulation experience. A comprehensive list can be found [here](https://docs.libretro.com/library/puae/#core-options).
+The PUAE core has a comprehensive set of configuration options which control the emulation experience. A comprehensive list can be found [here](https://docs.libretro.com/library/puae/#core-options).
 
 ### Model selection
 

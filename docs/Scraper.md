@@ -4,7 +4,7 @@ Scraping adds extra information to the game - Publisher, Developer, Release year
 
 ![A scraped game](images/scraper/scraped_game.png)
 
-Since EmulationStation 2.1.0 you can have a video preview as scraped art, provided that is's supported by the theme EmulationStation is using.
+Since EmulationStation 2.1.0 you can have a video preview as scraped art, provided that it's supported by the theme EmulationStation is using.
 
 RetroPie includes the following scrapers:
 

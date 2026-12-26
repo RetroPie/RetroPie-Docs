@@ -34,7 +34,7 @@ You need to make sure your controller is running the latest firmware version.
 7. You will then see the **Searching** screen, that will result in a list of nearby Bluetooth devices.
  It may be the case that the first time the results are returned, the name of the controller doesn't show, or that the MAC address doesn't show at all. If that's the case, you can either select the device if you know the MAC or search again.
 
-8. After it has successfully detected the the controller, select it from the list and then press **OK** to pair the controller.
+8. After it has successfully detected the controller, select it from the list and then press **OK** to pair the controller.
 
 9. Choose the **DisplayYesNo** option to complete the registration process.
 
@@ -164,7 +164,7 @@ input_save_state_btn = "7"
 ## Troubleshooting
 
 * Please make sure to update the firmware to the latest version before raising the issue in the [RetroPie Forums](https://retropie.org.uk/forum).
-* Try choosing a different 'mode' when pairing a 8BitDo controller if the controller doesn't work in EmulationStation. Most controllers allow starting with a differnt mode:
+* Try choosing a different 'mode' when pairing a 8BitDo controller if the controller doesn't work in EmulationStation. Most controllers allow starting with a different mode:
    - X-Input mode (recommended) by pressing _Start_ and _X_ buttons
    - D-Input mode by pressing _Start_ and _B_
    - Nintendo Switch mode by pressing _Start_ and _Y_

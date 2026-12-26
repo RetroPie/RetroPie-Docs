@@ -69,7 +69,7 @@ After the command is executed, reboot the system or reload the `xpad` driver in 
 ## Xboxdrv userspace driver
 
 /// warning | Note
-There are known incompatibilities with this driver when used in it's default configuration with the latest Linux kernels. The `xpad` driver is currently the best option to simply make an Xbox 360 or Xbox One controller operational in RetroPie.
+There are known incompatibilities with this driver when used in its default configuration with the latest Linux kernels. The `xpad` driver is currently the best option to simply make an Xbox 360 or Xbox One controller operational in RetroPie.
 
 These incompatibilities are not an issue when [using xboxdrv as a calibration and key-mapping tool](Universal-Controller-Calibration-&-Mapping-Using-xboxdrv) for almost any gamepad, including the Xbox 360 controller. When used this way, it's even possible for both xpad and xboxdrv to coexist together.
 ///
@@ -81,7 +81,7 @@ Access the [RetroPie Setup Script](Updating-RetroPie) and navigate to **Manage P
 After installation, the following the options are available to configure the driver:
 
 1. **Enable xboxdrv:** This will configure the `xboxdrv` service to start automatically, by adding the start-up command to `/etc/rc.local`.
-2. **Disable xboxdrv:** This will disable the driver by removing the start-up commoand from `/etc/rc.local`.
+2. **Disable xboxdrv:** This will disable the driver by removing the start-up command from `/etc/rc.local`.
 3. **Set Number of Controllers To Enable:** Default number of controllers is 2 (If you have more than two controllers, set this first before you enable xboxdrv).
 4. **Set Analog Stick Deadzone:** Smaller number = more responsive, Larger number = less responsive.
 

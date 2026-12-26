@@ -97,7 +97,7 @@ fb75007a1167bba05c4acadf90bc30d8  vgahead.sd3
 /// info | Note
 If your Spear of Destiny installation is missing the `.sdX` files, rename the `.sod` files from each episode so they have the corresponding extension (`.sd1` for Episode 1, `.sd2` for Episode 2, `.sd3` for Episode 3).
 
-Re-install or insatll `wolf4sdl` after you rename the files in order for the correct _Spear of Destiny_ game entries to appear in _Ports_.
+Re-install or install `wolf4sdl` after you rename the files in order for the correct _Spear of Destiny_ game entries to appear in _Ports_.
 ///
 
 

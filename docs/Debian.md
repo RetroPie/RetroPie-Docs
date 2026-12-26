@@ -83,7 +83,7 @@ at the end of `/etc/sudoers`. Replace **<user\>** with the name of your current 
 
 ### Cannot Install PS3 driver
 
-Ubuntu has an builtin PS3 bluetooth driver. There is no need to install _sixad_. Make your bluetooth dongle discoverable. Connect your controller over usb. Now open "Bluetooth system settings/add device". Select PS3 controller and click ok. Your controller should pair now if you press PS button.
+Ubuntu has a builtin PS3 bluetooth driver. There is no need to install _sixad_. Make your bluetooth dongle discoverable. Connect your controller over usb. Now open "Bluetooth system settings/add device". Select PS3 controller and click ok. Your controller should pair now if you press PS button.
 
 Sidenote: <https://retropie.org.uk/forum/topic/2736/ubuntu-16-04-install-genuine-ps3-controller-issue>
 

@@ -29,7 +29,7 @@ More info is provided [here](https://docs.libretro.com/library/fbneo/#building-r
 
 ## BIOS
 
-Pleace your BIOS files in
+Place your BIOS files in
 ```
 /home/pi/RetroPie/BIOS
 ```

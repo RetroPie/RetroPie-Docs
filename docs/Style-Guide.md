@@ -235,7 +235,7 @@ and is rendered like:
 Text content here
 ///
 
- The `tip` part of the heading is called the _type_ of the admonition and it determines the icon and colors used to style the admonition block. The folllowing types of admonitions are available for RetroPie Docs:
+ The `tip` part of the heading is called the _type_ of the admonition and it determines the icon and colors used to style the admonition block. The following types of admonitions are available for RetroPie Docs:
 
  - new
  - note

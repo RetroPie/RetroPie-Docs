@@ -1,4 +1,4 @@
-**Please check [FinalBurn-Neo](FinalBurn-Neo.md) for for basic information about controls and managing ROMs - this page is for specific information about the _lr-fbneo_ emulator's features.**
+**Please check [FinalBurn-Neo](FinalBurn-Neo.md) for basic information about controls and managing ROMs - this page is for specific information about the _lr-fbneo_ emulator's features.**
 
 *lr-fbneo* is a popular choice for the Raspberry Pi 2 and up, as it supports the latest FBNeo romset, and a broad set of features. FBNeo will usually outperform recent MAME in the games they both support, as its framework is more minimalistic and it tries to avoid wasting cpu power. Also, it is a libretro core, so enjoys all the benefits of that: centralised controller configurations, many customisation options, netplay, shader/overlay support, etc.
 

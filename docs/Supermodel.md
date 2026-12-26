@@ -17,7 +17,7 @@ The Model 3 was succeeded by the Sega NAOMI in 1998, followed by the Sega Hikaru
  * _supermodel3-scaled_: additional entry that scales the viewport to the display's video resolution. It will run the emulator fullscreen, but it needs additional processing power to scale the image. This entry should be used on a powerful system (i.e. PC).
  * _supermodel3-legacy_ (x86 only): additional entry for PC systems that are too weak to run the emulator with the new 3D renderer, it uses the _legacy3d_ renderer for the video output.
  
- To configure default options for all games or per-game options, the `Supermodel.ini` configuration file can be used. The parameters available are usually accompanied by the corresponding documetation in the file, the emulator's documentation can be consulted online [here](https://www.supermodel3.com/Help.html).
+ To configure default options for all games or per-game options, the `Supermodel.ini` configuration file can be used. The parameters available are usually accompanied by the corresponding documentation in the file, the emulator's documentation can be consulted online [here](https://www.supermodel3.com/Help.html).
 
 ## ROMS
 Accepted File Extensions: **.zip**
@@ -43,7 +43,7 @@ The controls are configured in the following configuration file:
 /opt/retropie/configs/arcade/supermodel3/Config/Supermodel.ini
 ```
 
-The emulator will auto-detect the gamepads connected and assign the default values configured in the configuration file. Common controls mapping is given below and each game can have it's own set of configuration.
+The emulator will auto-detect the gamepads connected and assign the default values configured in the configuration file. Common controls mapping is given below and each game can have its own set of configuration.
 
 | Arcade input | Gamepad/Keyboard |
 | :- | :- |

@@ -164,7 +164,7 @@ The following are the changes to the controls when using a joystick. For informa
 
 - In-game, to jump down through platforms, you have to hold **Down** and press **Jump**, instead of just pressing Down. 
 - All players with joysticks have **Random** and **Fast Map** menu controls. In addition, all players with joysticks have control in menus, not just Player 1.
-- When selecting skins, to have the game select one at random, you must press **Random** instead of Up and Down together. Similarly, instead of pressing Left and Right toegether to get a random skin for each match, you have to hold **Fast Map** and press **Random**.
+- When selecting skins, to have the game select one at random, you must press **Random** instead of Up and Down together. Similarly, instead of pressing Left and Right together to get a random skin for each match, you have to hold **Fast Map** and press **Random**.
 
 ### Xbox
 
@@ -924,7 +924,7 @@ This option allows you to choose whether item weights are selected from the maps
 
 This option allows you to select preset powerup weights. You can choose from 5 Custom Sets, Balanced Set, Weapons Only, Koopa Bros Weapons, Support Items, Booms and Shakes, Fly and Glide, Shells Only, Mushrooms Only, Super Mario Bros 1, Super Mario Bros 2, Super Mario Bros3, and Super Mario World. Each set has different weights for the various powerups.
 
-Below the 26 sliders are the Defaults and Clear buttons. The Defaults button returns the currently selected set to it's default values. The Clear button sets all the powerup weights to 0 for the currently selected set.
+Below the 26 sliders are the Defaults and Clear buttons. The Defaults button returns the currently selected set to its default values. The Clear button sets all the powerup weights to 0 for the currently selected set.
 
 As an example, the defaults for 1UP Mushrooms, Poison Mushrooms, POW Blocks, and MOd Blocks are 10, 5, 2, and 2 respectively. That means a 1UP is twice as likely to appear as a Poison Mushroom and 5 times as likely to appear as a POW, by default, and that POWs and MOds appear with equal frequency since they have the same number.
 
@@ -1158,7 +1158,7 @@ This will refresh all of the map thumbnails stored in the maps/cache subdirector
 
 When the level editor starts, you will be viewing the last level in the map list that was edited, or 0smw if the last edited map was deleted.
 
-To change which map you are looking at, press Page Up or Page Down. By switching the map in this way, you will lose any changes on the map that were you working on. So, before you switch maps, you should press S to save that map if you want to keep the changes.
+To change which map you are looking at, press Page Up or Page Down. By switching the map in this way, you will lose any changes on the map that you were working on. So, before you switch maps, you should press S to save that map if you want to keep the changes.
 
 ### Saving the Map
 
@@ -1170,7 +1170,7 @@ Before putting up your maps for download, you might want to take some pictures s
 
 ### Something you might want to know
 
-Make sure you play around with the controls a bit before trying to create an important map. Just remember that pressing S saves instantly to what ever map name is in the upper right corner, overwriting whatever was there before.
+Make sure you play around with the controls a bit before trying to create an important map. Just remember that pressing S saves instantly to whatever map name is in the upper right corner, overwriting whatever was there before.
 
 You can also press **F1** in the editor to bring up a help screen, in case you need it.
 
@@ -1251,7 +1251,7 @@ Pressing A will brings up the animated tileset. Select a tile by left clicking o
 
 >K
 
-Pressing K while holding the cursor over an Item Block, View Block, Note Block, Flip block, or Bounce Block will bring up a few options, depending on the block. Item and View Blocks will bring up an item weight menu, where you can set which items can be knocked out of the block. There is also an checkbox that, if marked, will make the block use the game's item weights. Along with the Item and View Block, all of the other blocks mentioned have a checkbox that, when marked, makes it a hidden block. For more information on hidden blocks, check the Special Blocks section further up.
+Pressing K while holding the cursor over an Item Block, View Block, Note Block, Flip block, or Bounce Block will bring up a few options, depending on the block. Item and View Blocks will bring up an item weight menu, where you can set which items can be knocked out of the block. There is also a checkbox that, if marked, will make the block use the game's item weights. Along with the Item and View Block, all of the other blocks mentioned have a checkbox that, when marked, makes it a hidden block. For more information on hidden blocks, check the Special Blocks section further up.
 
 >V
 
@@ -1335,7 +1335,7 @@ Exits back to Tile Mode if in any other mode. If in Tile Mode, ESC exits the lev
 
 When the world map editor starts, you will be viewing the 00small world map.
 
- To change which world map you are looking at, press Page Up or Page Down. By switching the world map in this way, you will lose any changes on the world map that were you working on. So, before you switch world map, you should press S to save that world map if you want to keep the changes.
+ To change which world map you are looking at, press Page Up or Page Down. By switching the world map in this way, you will lose any changes on the world map that you were working on. So, before you switch world map, you should press S to save that world map if you want to keep the changes.
 
 ### Saving the World Map
 

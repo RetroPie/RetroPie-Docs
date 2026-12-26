@@ -302,8 +302,8 @@ To make the Pi restart automatically if no wiimotes are detected, change rebootW
 If you now do a reboot using ```sudo reboot```, wait until emulationstation has been started. When it does, ```press 1+2``` on all of your wiimotes to register the wiimotes.
 If it's your first time booting emulationstation then you will be automatically at the controller config menu. If you've configured a controller previously then get to the menu using a configured keyboard or an alternative controller. 
 
-Hold any button on the wiimote (or if your using classic controller only method) then any button the classic controller.
-It should say `NintendoWiimote`. Define the controls and skip and inputs that aren't necessary. Click OK, by pressing A either on the wiimote or classic controller. If your using 2 or more wiimotes/classic controllers, you only need to define one classic controller/wiimote as they will ALL share the same controls.   
+Hold any button on the wiimote (or if you're using classic controller only method) then any button on the classic controller.
+It should say `NintendoWiimote`. Define the controls and skip any inputs that aren't necessary. Click OK, by pressing A either on the wiimote or classic controller. If you're using 2 or more wiimotes/classic controllers, you only need to define one classic controller/wiimote as they will ALL share the same controls.   
 
 You can compare my config to yours if you'd like. Don't copy and paste my config though. emulationstation needs to create this file in the menu and copy/pasting this part may cause problems later.  
 

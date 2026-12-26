@@ -181,7 +181,7 @@ Copy the BIOS files to
 /home/pi/RetroPie/BIOS/openmsx
 ````
 
-openMSX supports a large number of MSX machines, each machine with it's own firmware and BIOS files. By default, openMSX includes the open source [C-BIOS](http://cbios.sourceforge.net) files, which enables the emulation of a MSX2+ machine, but it only supports cartridge based ROMs, without cassette/disk support.
+openMSX supports a large number of MSX machines, each machine with its own firmware and BIOS files. By default, openMSX includes the open source [C-BIOS](http://cbios.sourceforge.net) files, which enables the emulation of a MSX2+ machine, but it only supports cartridge based ROMs, without cassette/disk support.
 
 The list of machines supported by openMSX is [here](https://github.com/openMSX/openMSX/tree/master/share/machines). Each machine has its own `.xml` file, where the ROMs needed are listed with their name and checksums. In order to emulate one of the machines, the necessary files listed in the `rom` tags should be copied in the openMSX BIOS folder.
 
@@ -252,7 +252,7 @@ To change the disc in-game, open the RetroArch menu (_Hotkey + X_), open then _D
 Multiple discs can be loaded simultaneously from Emulation Station into RetroArch by creating an M3U file (plain-text, `.m3u` extension). In its contents, enter the filenames of the DSK files one per line. In game you can then swap disks from the _Disc Control_ RetroArch menu, choosing one of the disks configured in the file from the _Current Disc Index_ selection.
 
 ## openMSX
-openMSX will by default use a MSX C-BIOS rom image. C-BIOS is not a real BIOS rom and has certain restrictions, such as no support for anything other then cartridges (ROMs). So there is no support for disk or cassette for instance.   
+openMSX will by default use a MSX C-BIOS rom image. C-BIOS is not a real BIOS rom and has certain restrictions, such as no support for anything other than cartridges (ROMs). So there is no support for disk or cassette for instance.   
 In addition to that, RetroPie configures 3 other machines, which can be chosen from the [Runcommand launch menu](Runcommand#runcommand-launch-menu):
 
 * MSX2 (launches the [BOOSTED_MSX2_EN](https://github.com/openMSX/openMSX/blob/master/share/machines/Boosted_MSX2_EN.txt) machine). It's a machine based on Philips NMS-8250 (most standard MSX2 in the Netherlands at least) with:
@@ -289,7 +289,7 @@ In addition to that, RetroPie configures 3 other machines, which can be chosen f
 ### Changing default machine to be emulated
 
 By default openMSX will emulate a MSX2+ using the C-BIOS ROM. To change this, you need to start openMSX, either by starting a game or from the commandline by typing `/opt/retropie/emulators/openmsx/bin/openmsx`.   
-When the emulator is running, press <kbd>F10</kbd> and you will get a overlay where you can type commands, here you need to type the following to change the default MSX to be emulated:
+When the emulator is running, press <kbd>F10</kbd> and you will get an overlay where you can type commands, here you need to type the following to change the default MSX to be emulated:
 
 ````
 set default_machine turbor

@@ -44,7 +44,7 @@ Shaders are small programs that a dedicated graphics chip (GPU) runs to alter th
 2. `crt-pi-curvature.glslp`
 ![](images/shaders/xsLAmVk.jpg)
 
-The second two presets are `crt-pi-vertical.glslp` and `crt-pi-curvature-vertical.glslp`, described in [Vertical games](#scaling-artfacts-particularly-in-vertical-games)
+The second two presets are `crt-pi-vertical.glslp` and `crt-pi-curvature-vertical.glslp`, described in [Vertical games](#scaling-artifacts-particularly-in-vertical-games)
 
 #### zfast
 
@@ -67,7 +67,7 @@ The final 2 presets are `zfast_crt_standard_vertical.glslp` and `zfast_crt_curve
 
 You can select either preset via the [Configuration Editor](Configuration-Editor). Choose **Configure basic libretro emulator options**, then choose a specific emulator or **Configure default options for all libretro emulators** to make the change system-wide. Then, set `Video Shader Enable` to `true` and then set `Video Shader File` to the desired shader.
 
-You can can save per-game or per-core, via opening the **RGUI** within a game with player 1's [Hotkey](Controller-Configuration#hotkey) combination **Hotkey+X**, then **Quick Menu** > **Shaders**:
+You can save per-game or per-core, via opening the **RGUI** within a game with player 1's [Hotkey](Controller-Configuration#hotkey) combination **Hotkey+X**, then **Quick Menu** > **Shaders**:
 
 ![](images/shaders/9cbhrVu.png)
 
@@ -77,7 +77,7 @@ Presets are saved under the following folder:
 
 `configs\all\retroarch\config\<CORE_NAME>\<GAME_NAME>.glslp`
 
-### Scaling artfacts (particularly in Vertical games)
+### Scaling artifacts (particularly in Vertical games)
 
 Some arcade games were run on a vertical CRT; a regular TV flipped over on its side. Whilst libretro shaders automatically rotate for this, the shadow mask effect does not, causing an unsightly 'rainbow' effect. Rather than add logic to the shader (making it slower), a special version for vertical games is available:
 

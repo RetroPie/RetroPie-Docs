@@ -28,7 +28,7 @@ nxengine-libretro uses Retroarch configurations. Add custom retroarch controls t
 For more information on custom RetroArch controls see: [RetroArch Configuration](RetroArch-Configuration)
 
 ## Saves
-nxengine-libretro does not support save states, but Cave Story itself includes many in-game save points and multiple profiles. Save profile files will be be saved as:
+nxengine-libretro does not support save states, but Cave Story itself includes many in-game save points and multiple profiles. Save profile files will be saved as:
 ```
 /home/pi/RetroPie/roms/ports/CaveStory/profile.dat
 /home/pi/RetroPie/roms/ports/CaveStory/profile2.dat

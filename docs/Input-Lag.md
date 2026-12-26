@@ -16,7 +16,7 @@ Add the following line to `/boot/config.txt` to cause newer TVs to automatically
 edid_content_type=4
 ```
 
-**NOTE**: Some TVs are known to look worse via 'GAME MODE'; typically those that have atypical native panel resolusions like 1366x768, where it may force them to run at 1080p/720p, causing ugly scaling.
+**NOTE**: Some TVs are known to look worse via 'GAME MODE'; typically those that have atypical native panel resolutions like 1366x768, where it may force them to run at 1080p/720p, causing ugly scaling.
 
 ## Use HDTV’s native display resolution
 If RetroPie outputs a resolution lower or higher than the maximum that your TV supports, your TV will always up or downscale the image to that maximum. Such operations are often VERY slow. 

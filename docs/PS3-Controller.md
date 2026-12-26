@@ -88,7 +88,7 @@ After installation of PS3 controller driver bluetooth connection of new controll
 
 ### Persisting bluetooth (`ps3controller` only)
 For bluetooth pairing to persist between reboots you need to make sure sixad is executed during startup.
-Exit EmulationStation and and edit `rc.local`.
+Exit EmulationStation and edit `rc.local`.
 
     shell
     sudo nano /etc/rc.local
@@ -96,7 +96,7 @@ Exit EmulationStation and and edit `rc.local`.
 Add `sixad --start &` before the line `exit 0` and save (ctrl-x then y)
 
 ## Manually setting input (`ps3controller` only)
-If the keys stop working in-game after switching to bluetooth or you want to configure inputs manually you can do this the recommended way using the RetroArch configuration UI (under `settings` > `input`) or by creating a input map manually:
+If the keys stop working in-game after switching to bluetooth or you want to configure inputs manually you can do this the recommended way using the RetroArch configuration UI (under `settings` > `input`) or by creating an input map manually:
 
     cd /opt/retropie/configs/all/retroarch-joypads/
     touch PLAYSTATION\(R\)3\ Controller.cfg
@@ -194,7 +194,7 @@ if we want it at boot time then we use this command:
 
 if you have any issues with the controller you can debug it with `sudo jstest /dev/input/js0`
 
-#### Input Lags or problems to connect more then 2 players
+#### Input Lags or problems to connect more than 2 players
 [Refer to here: Connection issues and input lags especially if you connect more than one BT device](Bluetooth-Controller#connection-issues)
 
 #### Disconnect Bluetooth Controller
