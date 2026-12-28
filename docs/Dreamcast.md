@@ -20,14 +20,14 @@ _The Sega Dreamcast is a 6th generation home video game console released by Sega
 * _Reicast_ can be very laggy and buggy, but it's useful for older (Pi2/Pi3) systems.
   Audio is choppy and not great, and degrades the longer the emulator is in use.  Restarting the emulator (and ultimately the Pi) may become a good idea after a couple hours of gameplay. There is a memory leak somewhere in the Reicast code. Low screen resolution are recommended to get best performance. Performance greatly suffers if HD resolutions are used.
 
-* _lr-flycast_ can be found in the _Optional_ packages section and is recommended for the libretro integration, having also better peformance than Reicast on Pi4+ platforms.    
+* _lr-flycast_ can be found in the _Optional_ packages section and is recommended for the libretro integration, having also better performance than Reicast on Pi4+ platforms.    
    **NOTE**: this core is using an older and un-maintained version of Flycast, suitable for older RaspiOS versions. For newer RaspiOS (Bookworm and later), the _lr-flycast-dev_ core is recommended.
 
 * *Redream* can be found in the _Experimental_ packages section and runs the best of the three options. However it can only be run on a Pi4 or a 64bit PC system, due to the OpenGL(ES)3 requirement.
 
 * _lr-flycast-dev_ can be found in the _Experimental_ packages section and it's the currently maintained libretro core from the Flycast. Recommended for recent systems and RaspiOS versions and better support for Naomi/Atomiswave games.
 
-* _Flycast_ standalone emulator can be found in the _Optional_ packages section. It uses the same codebase as the _lr-flycast-dev_ core, but with it's own interface and menu. It can be used as an alternative to the libretro core for weaker systems or when trying to squeeze more performance out of the emulator.
+* _Flycast_ standalone emulator can be found in the _Optional_ packages section. It uses the same codebase as the _lr-flycast-dev_ core, but with its own interface and menu. It can be used as an alternative to the libretro core for weaker systems or when trying to squeeze more performance out of the emulator.
 
 ## ROMS
 
@@ -143,7 +143,7 @@ If you want to be able to use 2 controllers at the same time, then you would add
 nb = 2
 ```
 
-Using the `+Start Reicast` script launches the game menu with a _Settings_ button. Controllers can be mapped directly from ths settings menu - this creates config files looking like:
+Using the `+Start Reicast` script launches the game menu with a _Settings_ button. Controllers can be mapped directly from the settings menu - this creates config files looking like:
 
 ```
 /opt/retropie/configs/dreamcast/mappings/evdev_Xbox360WirelessReceiver(XBOX).cfg

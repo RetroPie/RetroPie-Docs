@@ -117,7 +117,7 @@ More info about the **ogv** format understood by DirkSimple can be found at <htt
 
 Default **dapinput.ini**
 ```
-# Daphne cutom keyboard and joystick mapping
+# Daphne custom keyboard and joystick mapping
 #
 # Each input is mapped to 2 keyboard keys and one joystick button.
 # A joystick's first analog stick is also automatically mapped.
@@ -288,7 +288,7 @@ KEY_CONSOLE = SDLK_BACKSLASH 0 0
 KEY_TILT = SDLK_t 0 0
 END
 ```
-### Command Parametres
+### Command Parameters
 
 Example Dragon's Lair Commands file in
 

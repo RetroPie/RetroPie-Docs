@@ -104,7 +104,7 @@ The installer may ask you to point it to the starcraft location. This can be don
 
 If using the installation folder, make sure to also copy the `INSTALL.EXE` from the CD to where the game was installed, and rename it to `starcraft.mpq` before progressing.
 
-Alternatively, you can download the StarCraft: Remastered installer from Blizzard and install the game from it - this will will provide all the files you need, usually to the "C:\Program Files (x86)\StarCraft" directory.
+Alternatively, you can download the StarCraft: Remastered installer from Blizzard and install the game from it - this will provide all the files you need, usually to the "C:\Program Files (x86)\StarCraft" directory.
 
 Start up Stargus and select `starcraft.mpq` and it will begin extracting the assets needed to run on Stratagus. They will be extracted to:
 
@@ -114,7 +114,7 @@ C:\Users\<USERNAME>\AppData\Roaming\Stratagus\data.Stargus
 
 It should be ~500MB
 
-There are also some assets in the the following folder - these should also be copied over.
+There are also some assets in the following folder - these should also be copied over.
 
 ```
 C:\Program Files (x86)\Stargus

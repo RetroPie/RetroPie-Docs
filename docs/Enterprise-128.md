@@ -17,7 +17,7 @@ NOTE: The Enterprise 128 emulator provides also support for emulating the [Video
 
 ## Emulator: [lr-ep128emu](https://github.com/libretro/ep128emu-core)
 
-The Libretro _ep128emu_ core emulates the followig machines: Enterprise 64/128, Videoton TVC, Amstrad CPC and ZX Spectrum.
+The Libretro _ep128emu_ core emulates the following machines: Enterprise 64/128, Videoton TVC, Amstrad CPC and ZX Spectrum.
 
 In RetroPie, the core is configured to emulate just the first 2 machines types, with the Amstrad and ZX Spectrum having a different system folders and emulators assigned.
 

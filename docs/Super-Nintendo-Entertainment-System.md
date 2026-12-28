@@ -51,7 +51,7 @@ An optional emulator that is identical to PiSNES in that it is based on the same
 
 ### lr-bsnes
 
-Accuracy focused emulator, based on the [BSNES](https://github.com/bsnes-emu/bsnes). Should be used on the more powerfull systems like (PC, RPi4 or later).
+Accuracy focused emulator, based on the [BSNES](https://github.com/bsnes-emu/bsnes). Should be used on the more powerful systems like (PC, RPi4 or later).
 
 ### lr-fbneo
 

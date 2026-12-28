@@ -29,7 +29,7 @@ GZDoom is a 3D-accelerated Doom source port based on ZDoom. GZDoom features an O
 * Unicode fonts
 * ZScript
 
-It has the broadest support for mods and the best support for total conversions. It is also a bit more performance demanding than the other DOOM source ports available, being suitable for PC installations or more powerfull SBC platforms.
+It has the broadest support for mods and the best support for total conversions. It is also a bit more performance demanding than the other DOOM source ports available, being suitable for PC installations or more powerful SBC platforms.
 
 ### DSDA-Doom
 This is a successor of PrBoom+ with many new features, including:

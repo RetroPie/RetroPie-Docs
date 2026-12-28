@@ -71,7 +71,7 @@ If you have the official power supply for your Pi 4, you shouldn't have any prob
 
 ## Software
 
-The Raspberry Pi 4 model is supported by Raspbian starting with Raspbian Buster (based on [Debian 10 'buster'](https://www.debian.org/News/2019/20190706)), while RetroPie added support the the 4.6 image version.
+The Raspberry Pi 4 model is supported by Raspbian starting with Raspbian Buster (based on [Debian 10 'buster'](https://www.debian.org/News/2019/20190706)), while RetroPie added support in the 4.6 image version.
 
 ###Configuration changes
 
@@ -93,7 +93,7 @@ Key differences from the previous Raspberry Pi models:
 * the new GPU driver is implemented using the standard Linux [KMS/DRM APIs](https://en.wikipedia.org/wiki/Direct_Rendering_Manager)
 * the new GPU does not offer hardware OpenVG support
 * display rotation works only for simple 180 ° rotations, there's no direct rotation support for 90 ° and 270 ° (see the current [Video Documentation](https://www.raspberrypi.org/documentation/configuration/config-txt/video.md))
-* directly changing the screen resolution using `tvservice`/`fbset` does not affect DRM/KMS enabled application, so dynamically changing the framebuffer resolution will not work propertly
+* directly changing the screen resolution using `tvservice`/`fbset` does not affect DRM/KMS enabled application, so dynamically changing the framebuffer resolution will not work properly
 
     **NOTE** this affects the existing CRT-geared configurations or emulators that rely on `vcgencmd` to generate custom `hdmi_timings` mode and load it dynamically at runtime with `tvservice`. One alternative route would be to use X11 and `xrandr` for custom mode generation and mode switching
  

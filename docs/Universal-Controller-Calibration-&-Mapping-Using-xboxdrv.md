@@ -1,6 +1,6 @@
 # Controller mapping and calibration using Xboxdrv
 
- This guide will attempt to detail several advanced controller mappings and calibration techniques suitable for just about any controller. The focus will be on the use of **xboxdrv**, as it is an extremely versatile tool that can handle almost any situation and is able to be installed directly from from the 'RetroPie Setup' menu.
+ This guide will attempt to detail several advanced controller mappings and calibration techniques suitable for just about any controller. The focus will be on the use of **xboxdrv**, as it is an extremely versatile tool that can handle almost any situation and is able to be installed directly from the 'RetroPie Setup' menu.
 
  A complete list of its capabilities can be found [here](http://manpages.ubuntu.com/manpages/precise/man1/xboxdrv.1.html).
 
@@ -25,7 +25,7 @@ First, we need to make sure **xboxdrv** is installed. This can be done from the 
 cat /proc/bus/input/devices
 ```
 
-Press 'Enter' and look for the controller in the list of devices. It can be identified by it's name in the device groupings next to the line beginning with `N: Name=`. Once you find it, make a note of it's event number next to the line beginning with `H: Handlers= `. Next, we'll also need to make note of the event location by name for later use. To do that that, type:
+Press 'Enter' and look for the controller in the list of devices. It can be identified by its name in the device groupings next to the line beginning with `N: Name=`. Once you find it, make a note of its event number next to the line beginning with `H: Handlers= `. Next, we'll also need to make note of the event location by name for later use. To do that, type:
 ```
 ls /dev/input/by-id/
 ```
@@ -35,7 +35,7 @@ Press 'Enter' and your device should be listed here by name. In the event that y
 evtest /dev/input/event[•]
 ```
 
-Make sure to replace [•] with the controllers event number, then press 'Enter'. Here you will see a printout of information regarding your controller. Wait for it to finish and you will be met with a message that reads, _Testing ... (interrupt to exit)_. Now, when you press any button on your controller, a few lines of text will appear that make reference to the button's event `BTN_` name. Make a note of it's name and repeat with each button until all the names are known. After that, press your left analog stick in the up direction and you will notice that it is given an `ABS_` name. As up and down make the complete Y-Axis, both will have an identical name. The same goes for left and right that make up the X-Axis. After you note those two names, repeat the process for the right analog stick, as well as the directional pad. Depending on whether or not your controller has analog triggers, pressing them will either produce a `BTN_` name or an `ABS_` name. Also, you may find that your directional pad outputs a separate `BTN_` name for each direction rather than `ABS_` axis names. If your controller doesn't have any analog sticks or triggers, you will still be able to move forward using only the `BTN_` codes.
+Make sure to replace [•] with the controllers event number, then press 'Enter'. Here you will see a printout of information regarding your controller. Wait for it to finish and you will be met with a message that reads, _Testing ... (interrupt to exit)_. Now, when you press any button on your controller, a few lines of text will appear that make reference to the button's event `BTN_` name. Make a note of its name and repeat with each button until all the names are known. After that, press your left analog stick in the up direction and you will notice that it is given an `ABS_` name. As up and down make the complete Y-Axis, both will have an identical name. The same goes for left and right that make up the X-Axis. After you note those two names, repeat the process for the right analog stick, as well as the directional pad. Depending on whether or not your controller has analog triggers, pressing them will either produce a `BTN_` name or an `ABS_` name. Also, you may find that your directional pad outputs a separate `BTN_` name for each direction rather than `ABS_` axis names. If your controller doesn't have any analog sticks or triggers, you will still be able to move forward using only the `BTN_` codes.
 
 Now that we have all the event codes from the controller, we can begin mapping them to the virtual XBox360 controller in a command that will be added to `/etc/rc.local` so that it may launch along with RetroPie as it boots up. Below is a template that illustrates the command format. In essence, this command is simply mapping each of the event codes from the physical controller to the virtual XBox360 controller that xboxdrv will create. The specific information gathered from the steps above are marked with [•]. A legend for the virtual Xbox 360 controls can be found [here](https://retropie.org.uk/forum/assets/uploads/files/1517845735847-c27e4308-0602-4d94-bb0a-2c501ff005e6-image.png).
 
@@ -118,7 +118,7 @@ All that is really left is to add the command to `/etc/rc.local`. To do this typ
 ```
 sudo nano /etc/rc.local
 ```
-Press 'Enter' and paste the command into the file above the line readin `"exit 0"`. Now press 'Ctrl+o' to save the file, 'Enter' to confirm and 'Ctrl+x' to exit. Seeing as how this command is run as the system boots up, you'll now need to reboot by typing:
+Press 'Enter' and paste the command into the file above the line reading `"exit 0"`. Now press 'Ctrl+o' to save the file, 'Enter' to confirm and 'Ctrl+x' to exit. Seeing as how this command is run as the system boots up, you'll now need to reboot by typing:
 ```
 sudo reboot
 ```
@@ -143,7 +143,7 @@ Press 'Enter' and then we will need to determine which **js[•]** your controll
 cat /proc/bus/input/devices
 
 ```
-Press 'Enter' and look for the controller in the list of devices. It can be identified by it's name in the device groupings next to the line beginning with `N: Name=`. Once you find it, make a note of it's **js[•]** number next to the line beginning with `H: Handlers= `. After you know the js[•] number, you will then type:
+Press 'Enter' and look for the controller in the list of devices. It can be identified by its name in the device groupings next to the line beginning with `N: Name=`. Once you find it, make a note of its **js[•]** number next to the line beginning with `H: Handlers= `. After you know the js[•] number, you will then type:
 ```
 jstest /dev/input/js[•]
 ```
@@ -364,7 +364,7 @@ controller3=`cat /proc/bus/input/devices | egrep -i "js*" | sort | grep -o 'even
 controller4=`cat /proc/bus/input/devices | egrep -i "js*" | sort | grep -o 'event[0-9]' | sed -n -e '4{p;q}'`
 
 ### Set variables for your joypad and emulator
-### Basic Configuraions - Standard controller mappings 
+### Basic Configurations - Standard controller mappings 
 basicPS3="sudo /opt/retropie/supplementary/xboxdrv/bin/xboxdrv >/dev/null \
 	--evdev /dev/input/$controller1 \
 	--silent \
@@ -454,7 +454,7 @@ sudo chmod +x /opt/retropie/configs/all/runcommand-onstart.sh
 
 For some emulators we could face some problem, i have a PS3 controller recognized as input device `event2`, when i execute xboxdrv the controller is recognized as input device `event3`. The system now see 2 controller device, the PS3 as controller with id 0 and an Xbox360 controller with id 1, for the emulator you are now using the controller for player2 and this will cause some problem, for example you can only start a 2 players game, you can't quit the emulation via [Hotkey combination](Controller-Configuration#hotkey) **Hotkey+Start**. To solve the problem we have to specify on `retroarch.cfg` the id of the controller used by player1 and player2.
 
-This is the configuration for Final Burn Alpha, we have to add `input_playerx_joypad_index = "x"` for every controller between `input_remapping_directory = "/opt/retropie/configs/fba/"` and `#include "/opt/retropie/configs/all/retroarch.cfg"` where the first X is the player number, and the secon X is the controller ID.
+This is the configuration for Final Burn Alpha, we have to add `input_playerx_joypad_index = "x"` for every controller between `input_remapping_directory = "/opt/retropie/configs/fba/"` and `#include "/opt/retropie/configs/all/retroarch.cfg"` where the first X is the player number, and the second X is the controller ID.
 
 ``` ini
 # Settings made here will only override settings in the global retroarch.cfg if placed above the #include line

@@ -156,7 +156,7 @@ operation with PSX/PS2 pads. Connect an external pullup resistor (1.8k-4.7k) bet
 and 3.3V (P1-01) if you use it with PSX/PS2 pad.
 
 * **Q: N64/GC pads do not operate reliably**
-* A: These pads use an asynchronous communication prototol, and the bitbanging done by the driver assumes a fixed CPU frequency within certain limits. Power-saving features may break the operation, and should be disabled when using N64/GC pads. You can check whether frequency scaling is active by looking at /sys/devices/system/cpu/cpu0/cpufreq/scaling_* -nodes. It can be disabled by selecting "performance"-governor - see [this](https://wiki.debian.org/HowTo/CpuFrequencyScaling) page for more info.
+* A: These pads use an asynchronous communication protocol, and the bitbanging done by the driver assumes a fixed CPU frequency within certain limits. Power-saving features may break the operation, and should be disabled when using N64/GC pads. You can check whether frequency scaling is active by looking at /sys/devices/system/cpu/cpu0/cpufreq/scaling_* -nodes. It can be disabled by selecting "performance"-governor - see [this](https://wiki.debian.org/HowTo/CpuFrequencyScaling) page for more info.
 
 ## Version history
 ### 1.4 (30.05.2019)

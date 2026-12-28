@@ -5,7 +5,7 @@ How to pair with RetroPie
 * * To switch it off press Home button for 5 secs
 * Pairing mode shall be entered by pressing A + Home buttons together
 * * all four red lights shall start flashing quickly, if not pairing mode was not initiated, repeat previous steps again
-* * Warning, there are 4 pairing modes but only one work with with retropie
+* * Warning, there are 4 pairing modes but only one works with retropie
 * * * A + Home: keyboard pairing mode (use this one)
 * * * X + Home: gamepad pairing mode
 * * * B + Home: app pairing mode

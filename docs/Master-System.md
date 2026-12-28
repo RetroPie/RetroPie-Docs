@@ -11,7 +11,7 @@ _The Sega Master System was a 4th generation video game console released by Sega
 | [Osmose](https://github.com/RetroPie/osmose-rpi) | mastersystem  | .sms | none | /home/pi/osmose_files/osmose.ini |
 
 ## Emulators: [Osmose](https://github.com/RetroPie/osmose-rpi), [lr-genesis-plus-gx](https://github.com/libretro/Genesis-Plus-GX), [lr-picodrive](https://github.com/libretro/picodrive)
-Osmose has it's own configurations whereas lr-Genesis-Plus-GX and lr-picodrive utilise RetroArch configurations
+Osmose has its own configurations whereas lr-Genesis-Plus-GX and lr-picodrive utilise RetroArch configurations
 
 ## ROMS
 

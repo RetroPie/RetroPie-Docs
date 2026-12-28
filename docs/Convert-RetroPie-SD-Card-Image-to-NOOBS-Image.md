@@ -26,9 +26,9 @@ For OS X users, [here is a tutorial for mounting the filesystem](http://osxdaily
     * Change `name` to `RetroPie`
     * Optional) Change whatever else you want. At the very least you should probably change `url` to `https://retropie.org.uk/` to provide proper credit to the awesome people who put this project together!
     * (Optional) Replace the 'Raspbian_Full.png' with 'RetroPie.png' from [this image](https://www.petrockblock.com/wp-content/uploads/2015/06/RetroPieLogo2015Download.png) as an appropriate icon.
-    * (Optional) Replace any or all of the files in the 'slides_vga' folder with approporiate images. These will be shown during the install process.
+    * (Optional) Replace any or all of the files in the 'slides_vga' folder with appropriate images. These will be shown during the install process.
     * Replace the 'boot.tar.xz' and 'root.tar.xz' with the 'retropie.tar.xz' and 'boot.tar.xz' files you created in steps 6 and 10.
-    * Format and prepare an SD card as described in the [NOOBS Setup Guide](https://github.com/raspberrypi/noobs). RetroPie should be available as an option in the OS list next to Rasperry Pi OS.
+    * Format and prepare an SD card as described in the [NOOBS Setup Guide](https://github.com/raspberrypi/noobs). RetroPie should be available as an option in the OS list next to Raspberry Pi OS.
 15. _Profit!_
 
 &&NOTE**: If the boot process is halting at the resizing of the ext4 partition, delete `/etc/profile.d/01-expand.sh` on the ext4 partition. NOOBS already resized the partition.

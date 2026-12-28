@@ -22,7 +22,7 @@ _The RetroPie Setup Script automatically installs the Quake 1 shareware game dat
 ### Controls
 
 `libretro-tyrquake` utilises Retroarch configurations and is the recommended port, since it supports a joystick/gamepad to play. See [here](https://docs.libretro.com/library/tyrquake/#joypad) for how the inputs are mapped to the Quake's keyboard.    
-You can also switch to a mouse/keyboard combination by changing the the _Device Type_ of the Player 1 connected controller to _Keyboard + Mouse_.
+You can also switch to a mouse/keyboard combination by changing the _Device Type_ of the Player 1 connected controller to _Keyboard + Mouse_.
 
 The other ports use the keyboard and mouse for controls.
 

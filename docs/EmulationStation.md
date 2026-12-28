@@ -185,13 +185,13 @@ After configuring your controller in ES, your controller configurations will be 
 
 #### es_input.cfg edits
 
-RetroPie uses custom generation scripts that will create the controller configurations for many emulators after going through the initial ES controller configuration. If you remove or make any modifications to this configuration, the changes will not automatically propagate to the emulators, so it's recommended that any re-configuration of the controller to be perfromed from ES's input configuration dialog.
+RetroPie uses custom generation scripts that will create the controller configurations for many emulators after going through the initial ES controller configuration. If you remove or make any modifications to this configuration, the changes will not automatically propagate to the emulators, so it's recommended that any re-configuration of the controller be performed from ES's input configuration dialog.
 
 To reset completely the controller configuration in ES, use the RetroPie-Setup script to do it, by navigating to:
 
   _Retropie Setup ➤ Configuration/Tools ➤ emulationstation ➤ Clear / Reset EmulationStation Input Configuration_
   
-After the reset action above is performed, restart EmulationStation or the RetroPie system and EmulationStation will start with the input cofiguration dialog, asking for a new controller to be configured.
+After the reset action above is performed, restart EmulationStation or the RetroPie system and EmulationStation will start with the input configuration dialog, asking for a new controller to be configured.
 
 ### Scraper
 

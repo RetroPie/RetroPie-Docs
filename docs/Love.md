@@ -18,7 +18,7 @@ Place your Löve games in
 ```
 
 Note that love games are basically .zip files with a .love extension instead of a .zip, so when building LÖVE files from repos, the files all need to be in the top level directory (especially main.lua)
-(If you are an advanced user you can edit these files to change things like the game resolution, gampad/keyboard mappings, or add gamepad support
+(If you are an advanced user you can edit these files to change things like the game resolution, gamepad/keyboard mappings, or add gamepad support
 
 ## Controls
 

@@ -272,7 +272,7 @@ As you can see, I don't have a "Master" audio mixer, or a "PCM" audio mixer, but
 
 ### Step 4: Choosing the OMX Player Audio Device
 
-The last step is to select which Audio Device that OMXPlayer will use to play videos. EmulationStation uses OMX Player to play videos, and it doesn't use the ALSA settings we set earlier - it has it's own OMX PLAYER AUDIO DEVICE setting within the EmulationStation SOUND SETTINGS menu. You can choose from one of the following options:
+The last step is to select which Audio Device that OMXPlayer will use to play videos. EmulationStation uses OMX Player to play videos, and it doesn't use the ALSA settings we set earlier - it has its own OMX PLAYER AUDIO DEVICE setting within the EmulationStation SOUND SETTINGS menu. You can choose from one of the following options:
 
 * **local**: (RPi specific) This sets the OMX Player sound output to the 3.5mm Onboard Audio Card. This is the 2nd most common option for RPi Systems.
 * **hdmi**: (RPi specific) This sets the OMX Player sound output to the HDMI Audio Card. This is the most common option for RPi Systems.
